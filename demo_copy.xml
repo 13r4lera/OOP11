@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+  <route>
+    <name>Лесная тропа</name>
+    <distance>12.0</distance>
+    <difficulty>Лёгкая</difficulty>
+  </route>
+</routes>
